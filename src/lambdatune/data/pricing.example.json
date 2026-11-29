@@ -1,0 +1,11 @@
+{
+  "example": true,
+  "region": "us-east-1",
+  "currency": "USD",
+  "description": "EXAMPLE list prices for the first on-demand duration tier in us-east-1 (x86_64: first 6 billion GB-seconds/month at $0.0000166667; arm64: first 7.5 billion GB-seconds/month at $0.0000133334). Requests are $0.20 per million on both architectures. Not a quote: later tiers, other regions, discounts, Savings Plans, and the free tier (1M requests and 400,000 GB-seconds/month) are not applied. Verify every figure at https://aws.amazon.com/lambda/pricing/ before you rely on it.",
+  "request_usd_per_million": 0.20,
+  "gb_second_usd": {
+    "x86_64": 0.0000166667,
+    "arm64": 0.0000133334
+  }
+}
