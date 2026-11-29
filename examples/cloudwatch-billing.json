@@ -1,0 +1,76 @@
+{
+  "messageType": "DATA_MESSAGE",
+  "owner": "123456789012",
+  "logGroup": "/aws/lambda/billing-worker",
+  "logStream": "2026/01/15/[$LATEST]b1b1b1b1",
+  "subscriptionFilters": [
+    "lambdatune-demo"
+  ],
+  "logEvents": [
+    {
+      "id": "start",
+      "timestamp": 1768464000000,
+      "message": "START RequestId: 33333333-3333-4333-8333-000000000000 Version: $LATEST\n"
+    },
+    {
+      "id": "0",
+      "timestamp": 1768464000000,
+      "message": "REPORT RequestId: 33333333-3333-4333-8333-000000000001\tDuration: 8.20 ms\tBilled Duration: 189 ms\tMemory Size: 256 MB\tMax Memory Used: 200 MB\tInit Duration: 180.25 ms\n"
+    },
+    {
+      "id": "1",
+      "timestamp": 1768464000001,
+      "message": "REPORT RequestId: 33333333-3333-4333-8333-000000000002\tDuration: 9.10 ms\tBilled Duration: 10 ms\tMemory Size: 256 MB\tMax Memory Used: 210 MB\n"
+    },
+    {
+      "id": "2",
+      "timestamp": 1768464000002,
+      "message": "REPORT RequestId: 33333333-3333-4333-8333-000000000003\tDuration: 11.00 ms\tBilled Duration: 11 ms\tMemory Size: 256 MB\tMax Memory Used: 215 MB\n"
+    },
+    {
+      "id": "3",
+      "timestamp": 1768464000003,
+      "message": "REPORT RequestId: 33333333-3333-4333-8333-000000000004\tDuration: 12.40 ms\tBilled Duration: 13 ms\tMemory Size: 256 MB\tMax Memory Used: 220 MB\n"
+    },
+    {
+      "id": "4",
+      "timestamp": 1768464000004,
+      "message": "REPORT RequestId: 33333333-3333-4333-8333-000000000005\tDuration: 14.00 ms\tBilled Duration: 14 ms\tMemory Size: 256 MB\tMax Memory Used: 222 MB\n"
+    },
+    {
+      "id": "5",
+      "timestamp": 1768464000005,
+      "message": "REPORT RequestId: 33333333-3333-4333-8333-000000000006\tDuration: 15.50 ms\tBilled Duration: 176 ms\tMemory Size: 256 MB\tMax Memory Used: 225 MB\tInit Duration: 160.00 ms\n"
+    },
+    {
+      "id": "6",
+      "timestamp": 1768464000006,
+      "message": "REPORT RequestId: 33333333-3333-4333-8333-000000000007\tDuration: 18.20 ms\tBilled Duration: 19 ms\tMemory Size: 256 MB\tMax Memory Used: 228 MB\n"
+    },
+    {
+      "id": "7",
+      "timestamp": 1768464000007,
+      "message": "{\"time\": \"2026-01-15T12:05:00.000Z\", \"type\": \"platform.report\", \"record\": {\"requestId\": \"33333333-3333-4333-8333-000000000008\", \"status\": \"success\", \"metrics\": {\"durationMs\": 20.0, \"billedDurationMs\": 20, \"memorySizeMB\": 256, \"maxMemoryUsedMB\": 230}}}"
+    },
+    {
+      "id": "8",
+      "timestamp": 1768464000008,
+      "message": "REPORT RequestId: 33333333-3333-4333-8333-000000000009\tDuration: 22.40 ms\tBilled Duration: 23 ms\tMemory Size: 256 MB\tMax Memory Used: 232 MB\n"
+    },
+    {
+      "id": "9",
+      "timestamp": 1768464000009,
+      "message": "REPORT RequestId: 33333333-3333-4333-8333-000000000010\tDuration: 28.00 ms\tBilled Duration: 28 ms\tMemory Size: 256 MB\tMax Memory Used: 235 MB\n"
+    },
+    {
+      "id": "10",
+      "timestamp": 1768464000010,
+      "message": "REPORT RequestId: 33333333-3333-4333-8333-000000000011\tDuration: 35.60 ms\tBilled Duration: 36 ms\tMemory Size: 256 MB\tMax Memory Used: 238 MB\n"
+    },
+    {
+      "id": "11",
+      "timestamp": 1768464000011,
+      "message": "REPORT RequestId: 33333333-3333-4333-8333-000000000012\tDuration: 48.90 ms\tBilled Duration: 255 ms\tMemory Size: 256 MB\tMax Memory Used: 240 MB\tInit Duration: 205.40 ms\n"
+    }
+  ]
+}

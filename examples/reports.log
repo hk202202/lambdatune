@@ -1,0 +1,61 @@
+# Synthetic Lambda logs for the lambdatune demo. Not from a real account.
+# function: orders-api
+# architecture: x86_64
+
+START RequestId: 11111111-1111-4111-8111-000000000001 Version: $LATEST
+2026-01-15T12:00:00.000Z 11111111-1111-4111-8111-000000000001 INFO processed order 1000
+END RequestId: 11111111-1111-4111-8111-000000000001
+REPORT RequestId: 11111111-1111-4111-8111-000000000001	Duration: 12.40 ms	Billed Duration: 13 ms	Memory Size: 1024 MB	Max Memory Used: 142 MB
+
+REPORT RequestId: 11111111-1111-4111-8111-000000000002	Duration: 18.10 ms	Billed Duration: 229 ms	Memory Size: 1024 MB	Max Memory Used: 148 MB	Init Duration: 210.40 ms
+XRAY TraceId: 1-6789abcd-0123456789abcdef01234567	SegmentId: abcdef0123456789	Sampled: true
+
+REPORT RequestId: 11111111-1111-4111-8111-000000000003	Duration: 21.00 ms	Billed Duration: 21 ms	Memory Size: 1024 MB	Max Memory Used: 151 MB
+
+2026-01-15T12:00:03.123456+00:00 2026/01/15/[$LATEST]cafebabe REPORT RequestId: 11111111-1111-4111-8111-000000000004	Duration: 25.50 ms	Billed Duration: 26 ms	Memory Size: 1024 MB	Max Memory Used: 155 MB
+
+REPORT RequestId: 11111111-1111-4111-8111-000000000005	Duration: 30.00 ms	Billed Duration: 30 ms	Memory Size: 1024 MB	Max Memory Used: 158 MB
+
+REPORT RequestId: 11111111-1111-4111-8111-000000000006	Duration: 33.25 ms	Billed Duration: 34 ms	Memory Size: 1024 MB	Max Memory Used: 160 MB
+
+REPORT RequestId: 11111111-1111-4111-8111-000000000007	Duration: 40.00 ms	Billed Duration: 40 ms	Memory Size: 1024 MB	Max Memory Used: 164 MB
+
+REPORT RequestId: 11111111-1111-4111-8111-000000000008	Duration: 44.80 ms	Billed Duration: 233 ms	Memory Size: 1024 MB	Max Memory Used: 168 MB	Init Duration: 188.15 ms
+
+REPORT RequestId: 11111111-1111-4111-8111-000000000009	Duration: 52.10 ms	Billed Duration: 53 ms	Memory Size: 1024 MB	Max Memory Used: 170 MB
+
+REPORT RequestId: 11111111-1111-4111-8111-000000000010	Duration: 61.00 ms	Billed Duration: 61 ms	Memory Size: 1024 MB	Max Memory Used: 174 MB
+
+REPORT RequestId: 11111111-1111-4111-8111-000000000011	Duration: 88.40 ms	Billed Duration: 89 ms	Memory Size: 1024 MB	Max Memory Used: 176 MB
+
+REPORT RequestId: 11111111-1111-4111-8111-000000000012  Duration: 140.20 ms  Billed Duration: 141 ms  Memory Size: 1024 MB
+Max Memory Used: 180 MB
+
+# function: thumbnail
+# architecture: arm64
+
+REPORT RequestId: 22222222-2222-4222-8222-000000000001	Duration: 40.00 ms	Billed Duration: 40 ms	Memory Size: 512 MB	Max Memory Used: 280 MB
+
+REPORT RequestId: 22222222-2222-4222-8222-000000000002	Duration: 55.20 ms	Billed Duration: 56 ms	Memory Size: 512 MB	Max Memory Used: 300 MB
+
+REPORT RequestId: 22222222-2222-4222-8222-000000000003	Duration: 60.00 ms	Billed Duration: 60 ms	Memory Size: 512 MB	Max Memory Used: 310 MB
+
+REPORT RequestId: 22222222-2222-4222-8222-000000000004	Duration: 70.50 ms	Billed Duration: 71 ms	Memory Size: 512 MB	Max Memory Used: 320 MB
+
+START RequestId: 22222222-2222-4222-8222-000000000005 Version: $LATEST
+REPORT RequestId: 22222222-2222-4222-8222-000000000005	Duration: 80.00 ms	Billed Duration: 321 ms	Memory Size: 512 MB	Max Memory Used: 330 MB	Init Duration: 240.50 ms
+END RequestId: 22222222-2222-4222-8222-000000000005
+
+REPORT RequestId: 22222222-2222-4222-8222-000000000006	Duration: 90.25 ms	Billed Duration: 91 ms	Memory Size: 512 MB	Max Memory Used: 340 MB
+
+REPORT RequestId: 22222222-2222-4222-8222-000000000007	Duration: 110.00 ms	Billed Duration: 110 ms	Memory Size: 512 MB	Max Memory Used: 350 MB
+
+REPORT RequestId: 22222222-2222-4222-8222-000000000008	Duration: 130.40 ms	Billed Duration: 131 ms	Memory Size: 512 MB	Max Memory Used: 360 MB
+
+REPORT RequestId: 22222222-2222-4222-8222-000000000009	Duration: 150.00 ms	Billed Duration: 150 ms	Memory Size: 512 MB	Max Memory Used: 370 MB
+
+REPORT RequestId: 22222222-2222-4222-8222-000000000010	Duration: 180.75 ms	Billed Duration: 181 ms	Memory Size: 512 MB	Max Memory Used: 380 MB
+
+REPORT RequestId: 22222222-2222-4222-8222-000000000011	Duration: 220.10 ms	Billed Duration: 221 ms	Memory Size: 512 MB	Max Memory Used: 390 MB
+
+REPORT RequestId: 22222222-2222-4222-8222-000000000012	Duration: 260.00 ms	Billed Duration: 260 ms	Memory Size: 512 MB	Max Memory Used: 400 MB
